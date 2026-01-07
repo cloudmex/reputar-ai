@@ -62,6 +62,8 @@ export default function Taskbar({ onOpenRegister, onOpenDashboard, onOpenRateAge
             8453: 'Base',
             84531: 'Base Goerli',
             84532: 'Base Sepolia',
+            11155111: 'Ethereum Sepolia',
+            421614: 'Arbitrum Sepolia',
             0xa516: 'Oasis Emerald',
             0x5afe: 'Oasis Sapphire'
         };
